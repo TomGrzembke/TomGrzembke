@@ -42,3 +42,6 @@ Click on Page links with a 🔎 to get a deep dive into my tasks and the game's 
 </div>
 
 #
+
+<!-- Original badge: 20x120  -->
+<img src="https://komarev.com/ghpvc/?username=TomGrzembke" width="0" height="0" alt="" /> 
