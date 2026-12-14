@@ -27,7 +27,7 @@ Click on Page links with a 🔎 to get a deep dive into my tasks and the game's 
 | Icon | Project Page | Genre | Tools |
 | :---: | :--- | :--- | :--- |
 | <p align="center"><img width="102" height="96" alt="image" src="https://github.com/user-attachments/assets/6317719c-af0d-4c43-b820-e7c3908e68dd" /></p> | 🔎 [Boomy World](https://github.com/TomGrzembke/BoomyWorld-Showcase/tree/main)| 2D Action Bomber | Unity, Poki |
-| <p align="center"><img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/47b478c7-0fa8-46f5-a534-3d029c3ab444" /></p>| 🔎 [Nordic Towers](https://github.com/TomGrzembke/NordicTowers-Showcase/tree/main)| 2D Tetrislite | Unity |
+| <p align="center"><img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/47b478c7-0fa8-46f5-a534-3d029c3ab444" /></p>| 🔎 [Nordic Towers](https://github.com/TomGrzembke/NordicTowers-Showcase/tree/main)| 2D Tetrislike | Unity |
 | 📃 | 🔎 [Unity Mobile Energy Optimization](https://github.com/TomGrzembke/UnityTemplateLowPower)| Paper | Unity, Google Sheets | 
 | <p align="center"><img width="280" height="127" alt="SkippebbleFontMainMenu" src="https://github.com/user-attachments/assets/d676d9d3-146f-4f99-8db3-85c0e83e12de" /></p> | 🎮 [Skippebble](https://s4g.itch.io/skippebble)| 3D Re-action-Game | Unreal, Blueprints only | 
 | <p align="center"><img width="250" height="116" alt="Zugzwang_MainMenuBanner" src="https://github.com/user-attachments/assets/4c6c01c1-8e1f-46d5-9b7c-cbdd31c2d467" /></p>| 🔎 [Zugzwang](https://github.com/TomGrzembke/ZugZwang)| 3D Mobile Chess-Swiper | Unity, C# |
